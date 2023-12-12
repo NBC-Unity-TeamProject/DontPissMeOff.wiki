@@ -126,3 +126,39 @@
 
 ## 📗BossRobotRightArmCannon.cs
 - 클래스입니다.
+
+
+## 📗BossRobotOpening.cs
+- 클래스입니다.
+
+
+## 📗BossRobotGate.cs
+- 클래스입니다.
+
+
+## 📗BossSpawnEnemy.cs
+- 클래스입니다.
+
+
+## 📗BossAnimationData.cs
+- 클래스입니다.
+
+
+## 📗BossRobotStateMachine.cs
+- 클래스입니다.
+
+
+## 📗BossRobotBaseState.cs
+- 클래스입니다.
+
+
+## 📗BossRobotIdleState.cs
+- 클래스입니다.
+
+
+## 📗BossRobotChasingState.cs
+- 클래스입니다.
+
+
+## 📗BossRobotBaseState.cs
+- 클래스입니다.
