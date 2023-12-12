@@ -52,6 +52,15 @@
 - **``RaycastToTag(Vector3 origin, Vector3 direction, float distance, string targetTag)``**
   - 방향과 거리를 매개변수로 받아서 지정된 태그의 오브젝트에 레이가 충돌했는지 검사하는 메서드.
 
+## 📗EliteStatus.cs
+- Health클래스를 상속받으며 특수한 적 캐릭터(Elite Enemy)만의 체력을 구성하고 체력별 상태변화를 위한 클래스.
+
+- **``TakeDamage(int damage)``**
+  - 기존 TakeDamage 메서드를 호출한 후에 health값이 특정 값 이하이면 PhaseIndex를 증가시키고 UpdatePhase메서드를 호출합니다.
+
+- **``UpdatePhase()``**
+  - PhaseIndex 값을 Animator의 "Phase" 파라미터로 설정하는 역할을 합니다.
+
 ## 📗EnemySO.cs
 - 적의 추적 사거리 공격 사거리 데미지, 땅 관련 데이터, 공격 관련 데이터 등을 담고있는 ScriptableObject.
 
