@@ -3,7 +3,7 @@
 
 ### 💻 Code
 <details>
-<summary>Weapon.cs</summary>
+<summary>IWeapon.cs</summary>
 
 ```cs
 public interface ILeftClick
@@ -21,5 +21,5 @@ public interface IRClick
     public void OnRClicked();
 }
 ```
-총기 조작의 각각의 입력을 처리하는 인터페이스를 정의
 </details>
+총기 조작의 각각의 입력을 처리하는 인터페이스를 정의
