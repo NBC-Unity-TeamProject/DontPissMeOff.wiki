@@ -67,3 +67,11 @@
 - **``OnTriggerEnter(Collider other)``**
   - Player 객체가 트리거 콜라이더에 진입한 경우, 무기를 획득하는 로직을 처리합니다.
   
+## 📗Pistol.cs / Rifle.cs / Shotgun.cs / SniperRifle.cs
+- 아이템화 하여 맵에서 획득할 수 있는 총기에 적용되는 스크립트입니다.
+
+- **``## 📗GunItem.cs
+- 아이템화 하여 맵에서 획득할 수 있는 총기에 적용되는 스크립트입니다.
+
+- **``Start()``**
+  - IWeapon.cs에서 정의한 인터페이스에 WeaponStrategy.cs에서 구현한 기능을 각 총기마다 다르게 적용합니다.
