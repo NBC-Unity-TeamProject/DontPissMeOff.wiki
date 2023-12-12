@@ -46,24 +46,24 @@
     }
 ```
 
-void OnRetry()
+* void OnRetry()
 리트라이 콜백
 
-void SetEvent()
+* void SetEvent()
 이벤트 데이터 셋팅
 
-void StartEventMode()
+* void StartEventMode()
 이벤트 시작 시 처리
 
-void OnClearEvent()
+* void OnClearEvent()
 이벤트 클리어 콜백
 
-void OnFailEvent()
+* void OnFailEvent()
 이벤트 실패 콜백
 
-void OnEnemyDied()
+* void OnEnemyDied()
 에너미 사망 콜백
 
-void EnemyClear()
+* void EnemyClear()
 모든 에너미를 지우는 메서드
 </details>
