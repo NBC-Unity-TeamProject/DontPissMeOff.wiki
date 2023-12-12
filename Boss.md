@@ -1,21 +1,8 @@
 # 📌 Boss
 ## 📗BossRobot.cs
+- 보스 로봇의 전반적인 상태를 담당하는 클래스입니다.
 
-### 💻 Code
-<details>
-<summary>BossRobot.cs</summary>
-
-```cs
-```
-</details>
 
 
 ## 📗BossRobotHealth.cs
 
-### 💻 Code
-<details>
-<summary>BossRobotHealth.cs</summary>
-
-```cs
-```
-</details>
