@@ -51,3 +51,9 @@
 
 - **``RaycastToTag(Vector3 origin, Vector3 direction, float distance, string targetTag)``**
   - 방향과 거리를 매개변수로 받아서 지정된 태그의 오브젝트에 레이가 충돌했는지 검사하는 메서드.
+
+## 📗EnemySO.cs
+- 적의 추적 사거리 공격 사거리 데미지, 땅 관련 데이터, 공격 관련 데이터 등을 담고있는 ScriptableObject.
+
+## 📗EnemySpawnData.cs
+- 적이 생성되는 구간의 번호, 적 타입, 적이 생성되는 위치를 담고있는 ScriptableObject.
