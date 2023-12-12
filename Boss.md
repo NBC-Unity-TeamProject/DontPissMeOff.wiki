@@ -105,8 +105,9 @@
   - 보스 로봇이 걷는 사운드를 실행합니다. 걷는 애니메이션이 시작할 때 실행됩니다.
 
 ## 📗BossShoulderMissileController.cs
-- 클래스입니다.
+- 보스 로봇의 숄더 미사일을 컨트롤하는 클래스입니다.
 
+- **``Start()``**
 
 ## 📗BossRightArmCannonController.cs
 - 클래스입니다.
