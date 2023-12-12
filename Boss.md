@@ -72,12 +72,57 @@
   - 왼쪽 팔의 공격 애니메이션 도중 사운드를 실행합니다.
 
 ## 📗BossRobotRightArm.cs
-- 보스의 실질적인 체력을 담당하는 ``Health``클래스와 보스 체력 UI를 담당하는 ``UIHPBar``를 연결하는 클래스입니다.
+- 보스의 오른쪽 팔을 담당하는 클래스입니다.
 
 - **``ActiveRightArm()``**
   - 오른쪽 팔이 파괴되는 애니메이션에서 망가진 오른쪽 팔 오브젝트를 활성화합니다.
 
+- **``RightArmSmallExplosion(int index)``**
+  - SmallExplosion 파티클 배열의 특정 index을 Play 합니다. 애니메이션 도중 메서드가 실행됩니다.
+
+- **``RightArmBigExplosion(int index)``**
+  - BigExplosion 파티클 배열의 특정 index을 Play 합니다. 애니메이션 도중 메서드가 실행됩니다.
+
+- **``DropRightArm()``**
+  - 활성화된 망가진 오른쪽 팔 오브젝트를 독립적으로 만들고 특정 방향으로 날아가게 합니다.
+
+- **``IEnumerator DestroyRightArmCO()``**
+  - 일정 시간 이후 망가진 오른쪽 팔 오브젝트를 비활성화합니다.
+
 ## 📗BossRobotBody.cs
-- 보스의 실질적인 체력을 담당하는 ``Health``클래스와 보스 체력 UI를 담당하는 ``UIHPBar``를 연결하는 클래스입니다.
+- 보스의 몸통을 담당하는 클래스입니다.
 
 - **``BodySmallExplosion(int index)``**
+  - SmallExplosion 파티클 배열의 특정 index을 Play 합니다. 애니메이션 도중 메서드가 실행됩니다.
+
+- **``BodyBigExplosion(int index)``**
+  - BigExplosion 파티클 배열의 특정 index을 Play 합니다. 애니메이션 도중 메서드가 실행됩니다.
+
+- **``PlayRepairTimeLine()``**
+  - 보스 로봇을 수리하러 도망치는 타임라인을 실행합니다. 도망가는 애니메이션 마지막에 실행됩니다.
+
+- **``PlayWalkingSound()``**
+  - 보스 로봇이 걷는 사운드를 실행합니다. 걷는 애니메이션이 시작할 때 실행됩니다.
+
+## 📗BossShoulderMissileController.cs
+- 클래스입니다.
+
+
+## 📗BossRightArmCannonController.cs
+- 클래스입니다.
+
+
+## 📗BossRobotStompController.cs
+- 클래스입니다.
+
+
+## 📗BossRobotShoulderMissile.cs
+- 클래스입니다.
+
+
+## 📗BossRobotLeftArmBeam.cs
+- 클래스입니다.
+
+
+## 📗BossRobotRightArmCannon.cs
+- 클래스입니다.
