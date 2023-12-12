@@ -1,4 +1,21 @@
 # 📌 Guide
+
+## 📗GuideData.cs
+
+- **``class GuideData : ScriptableObject``**
+  - 가이드 콘텐츠 리스트를 포함한 데이터 컨테이너 입니다.
+
+- **``class GuideContent``**
+  - 가이드의 내용과, 가이드 타입 토글을 담은 클래스 입니다.
+  - Odin Inspector Asset을 위해 각 타입은 클래스로 구현이 되어 있습니다.
+
+- **``class WaitInput``**
+  - 특정 인풋을 받아야 하는 타입의 가이드 속성들을 담은 클래스 입니다.
+
+- **``class WaitTime``**
+  - 일반적인 타입의 가이드 속성들을 담은 클래스 입니다.
+
+
 ## 📗GuideController.cs
 
 - **``void SetGuideContent(GuideData guideData)``**
@@ -18,4 +35,3 @@
 
 - **``IEnumerator WaitForTime(float waitTime)``**
   - 가이드 재생 후 waitTime 만큼 대기를 걸어주는 코루틴 입니다.
-</details>
