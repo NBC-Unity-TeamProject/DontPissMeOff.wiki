@@ -31,3 +31,39 @@
 
 - **``FireBullet(GameObject bulletObject, Vector3 targetDirection)``**
   - 입력된 총알 객체와 타겟 방향을 사용해 총알을 발사합니다.
+
+## 📗WeaponStrategy.cs
+- 총기마다 다른 기능을 전략패턴으로 구현합니다.
+
+- **``SniperRifleLeft``**
+  - 다른 총과 달리 Ray를 사용하는 저격총의 좌클릭을 구현합니다.
+  
+- **``ShotGunLeft``**
+  - 샷건의 산탄 기능을 구현합니다.
+  
+- **``ShotGunReload``**
+  - 장전 중에 끊고 사격을 할 수 있는 샷건의 장전기능을 구현합니다.
+  
+- **``SetAccuracy()``**
+  - 각각의 상태에 대해서 총기의 명중률을 조정합니다.
+
+- **``BaseShot``**
+  - 총의 기본 사격을 구현합니다.
+
+- **``Reload``**
+  - 총의 기본 장전을 구현합니다.
+
+## 📗GunData.cs
+- 총기의 정보를 저장할 SO입니다.
+
+대미지, 총알의 속도, 재장전시간, 연사력, 장전속도, 명중률, 장탄수, 총기타입, 사격 모드가 저장됩니다.
+
+## 📗GunItem.cs
+- 아이템화 하여 맵에서 획득할 수 있는 총기에 적용되는 스크립트입니다.
+
+- **``Start()``**
+  - 아이템 획득 시 UI에 반영할 수 있게 UISelectGun 객체를 찾아 selectGun 필드에 할당합니다.
+  
+- **``OnTriggerEnter(Collider other)``**
+  - Player 객체가 트리거 콜라이더에 진입한 경우, 무기를 획득하는 로직을 처리합니다.
+  
