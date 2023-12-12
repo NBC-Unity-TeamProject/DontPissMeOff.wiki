@@ -23,3 +23,11 @@
 - **``RetryGame()``**
   - 게임 내에서 사용자가 게임을 다시 시작할 때 호출되며, 마우스 커서를 잠금으로 설정하고 onRetry이벤트에 연결된 작업을 수행합니다.
   - 현재 이벤트구간의 유무를 확인하고 currentSector와 currentEvent의 OnRetry()를 각각 실행합니다.
+
+- **``SaveLastData()``**
+  - 현재 섹터의 인덱스, 플레이어의 체력등을 저장데이터에 할당한 후 SaveData를 직렬화 합니다.
+  - PlayerPrefs를 사용하여 "SaveData"라는 키로 저장합니다.
+
+- **``LoadLastData()``**
+  - PlayerPrefs에서 "SaveData" 키에 해당하는 값을 가져옵니다. 이 값이 없으면 기본값으로 "{}"를 사용합니다.
+  - JSON 형식의 문자열을 이용하여 직렬화된 데이터를 역직렬화하여 saveData 객체에 복원하고 saveData 객체를 반환합니다.
