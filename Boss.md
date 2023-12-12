@@ -1,9 +1,20 @@
 # 📌 Boss
-## 📗Boss.cs
+## 📗BossRobot.cs
 
 ### 💻 Code
 <details>
-<summary>Boss.cs</summary>
+<summary>BossRobot.cs</summary>
+
+```cs
+```
+</details>
+
+
+## 📗BossRobotHealth.cs
+
+### 💻 Code
+<details>
+<summary>BossRobotHealth.cs</summary>
 
 ```cs
 ```
