@@ -66,12 +66,6 @@
 - **``GetNormalizedTime(Animator animator, string tag)``**
   - 애니메이션의 정규화된 시간을 반환하는 메서드.
 
-- **``범위 체크 메서드``**
-  - IsInChaseRange, IsInAttackRange 등 적이 추적 범위 또는 공격 범위에 있는지를 체크하는 메서드.
-
-- **``RaycastToTag(Vector3 origin, Vector3 direction, float distance, string targetTag)``**
-  - 방향과 거리를 매개변수로 받아서 지정된 태그의 오브젝트에 레이가 충돌했는지 검사하는 메서드.
-
 
 ## 📗PlayerStatus.cs
 - Health클래스를 상속받으며 플레이어만의 체력을 구성하고 체력별 상태변화를 위한 클래스.
