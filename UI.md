@@ -113,3 +113,80 @@
 - **``RetryButtonDown()``**
   - 카운트다운 상태를 false로 설정하고, 게임 오버 화면을 비활성화합니다. 그리고 게임 재시작을 위해 씬을 로드합니다.
 
+## 📗UISelectGun.cs
+
+- 무기 선택 UI를 관리합니다.
+
+- **``Awake()``**
+  - 부모 객체에서 GameUIController 컴포넌트 및 RectTransform을 가져옵니다.
+
+- **``Start()``**
+  - 초기화를 위해 필요한 메서드들을 호출하고, 초기 선택된 무기를 활성화합니다.
+
+- **``Update()``**
+  - 무기 선택 UI가 표시되어 있고 게임이 일시정지 상태가 아닌 경우, 마우스 휠 값에 따라 무기를 변경합니다.
+
+- **``AddToggleEvents()``**
+  - 무기 토글들에 대한 이벤트를 추가합니다. 각 토글에 대해 크로스헤어와 이미지 크기를 변경하는 애니메이션을 처리합니다.
+
+- **``DisableAllWeaponToggles()``**
+  - 모든 무기 토글을 비활성화합니다.
+
+- **``ChangeWeapon(float wheelValue)``**
+  - 마우스 휠 값에 따라 무기를 변경합니다.
+
+- **``GetCurrentSelectedWeapon()``**
+  - 현재 선택된 무기를 반환합니다.
+
+- **``GetRightWeapon()``**
+  - 마우스 휠을 오른쪽으로 돌렸을 때의 무기를 반환합니다.
+
+- **``GetLeftWeapon()``**
+  - 마우스 휠을 왼쪽으로 돌렸을 때의 무기를 반환합니다.
+
+- **``OnShowGunButtonDown(InputAction.CallbackContext context)``**
+  - 무기 선택 버튼을 눌렀을 때의 동작을 처리합니다.
+
+- **``OnShowGunButtonUp(InputAction.CallbackContext context)``**
+  - 무기 선택 버튼을 뗐을 때의 동작을 처리하고, 변경된 무기를 적용합니다.
+
+- **``OnShowGunNumberButtonDown(InputAction.CallbackContext context)()``**
+  - 숫자 키로 무기를 직접 선택했을 때의 동작을 처리합니다.
+
+- **``SetChangedWeapon()``**
+  - 변경된 무기를 게임에 적용하고 UI를 업데이트합니다.
+
+- **``UnlockWeapon(GunType gunType)()``**
+  - 새로운 무기를 언락하고 UI를 업데이트합니다.
+
+- **``OnRetry()``**
+  - 게임을 다시 시작할 때 언락된 무기 정보를 로드하여 UI를 업데이트합니다.
+
+## 📗UISetting.cs
+
+- 게임 설정을 관리합니다.
+
+- **``Awake()``**
+  - 버튼 클릭 이벤트를 설정합니다.
+
+- **``Start()``**
+  - 저장된 사용자 설정을 불러와 UI에 반영합니다.
+
+- **``OnMouseSensitivityValueChanged(float value)``**
+  - 마우스 감도 슬라이더 값이 변경될 때 호출되는 메서드로, 값을 반올림하여 표시하고 UI에 업데이트합니다.
+
+- **``OnCancelBtnClicked()``**
+  - 설정 취소 버튼이 클릭될 때 호출되는 메서드로, 변경된 설정을 저장하고 팝업을 닫습니다.
+
+- **``SavePrefs()``**
+  - 변경된 설정을 PlayerPrefs에 저장하는 메서드입니다.
+
+- **``OnBgmValueChanged(float value)``**
+  - BGM 볼륨 슬라이더 값이 변경될 때 호출되는 메서드로, BGM의 볼륨을 조절합니다.
+
+- **``OnEffectValueChanged(float value)``**
+  - 효과음 볼륨 슬라이더 값이 변경될 때 호출되는 메서드로, 효과음의 볼륨을 조절합니다.
+
+- **``OnLowGraphicClicked(bool value), OnMideumGraphicClicked(bool value), OnHighGraphicClicked(bool value)``**
+  - 그래픽 설정 토글이 변경될 때 호출되는 메서드로, 그래픽 설정을 변경하고 GraphicsManager.Instance.SetPipeline 메서드를 호출하여 씬의 그래픽을 업데이트합니다.
+
