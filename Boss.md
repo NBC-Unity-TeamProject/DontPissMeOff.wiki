@@ -187,7 +187,7 @@
 - **``ExplodeGate1()`` ``ExplodeGate2()``**
   - 관련 애니메이션의 특정 시간대에 코루틴을 사용하기 위한 메서드입니다.
 
-- **``IEnumerator ExplodeGate1CO()`` ``IEnumerator ExplodeGate2CO()`` 
+- **``IEnumerator ExplodeGate1CO()`` ``IEnumerator ExplodeGate2CO()``**
   - 게이트 폭발 파티클을 일정 시간 딜레이를 주면서 실행합니다.
 
 ## 📗BossSpawnEnemy.cs
@@ -203,16 +203,29 @@
 
 
 ## 📗BossRobotBaseState.cs
-- 클래스입니다.
+- 보스 로봇의 상태를 관리하는 기반 클래스입니다.
 
+- **``UpdatePosition()`` ``Rotate()``**
+  - 보스 로봇의 움직임과 회전을 제어합니다.
 
-## 📗BossRobotIdleState.cs
-- 클래스입니다.
+- **``UpdateDirZ()``**
+  - 플레이어 위치를 확인하면서 보스 로봇 애니메이션의 블렌드 트리 변수값을 업데이트 합니다.
 
+- **``DestroyLeftArm()`` ``DestroyRightArm()`` ``Repair()``**
+  - ``BossRobot``클래스의 조건들을 확인하면서 ``BossRobotDestroyedLeftArmState``나 ``BossRobotRepairState``등으로 상태 전환을 합니다.
 
-## 📗BossRobotChasingState.cs
-- 클래스입니다.
+- **``IsInChaseRange()`` ``IsInStompAttackRange()``**
+  - 플레이어와의 거리를 계산하면서 특정 조건일 때 상태 전환을 합니다.
 
+### 📃BossRobotIdleState.cs
+- 플레이어를 공격하는 패턴을 정하는 상태 클래스입니다.
 
-## 📗BossRobotBaseState.cs
-- 클래스입니다.
+### 📃BossRobotChasingState.cs
+- 플레이어를 쫓아가는 상태 클래스입니다.
+
+### 📃BossRobotAttackMissileState.cs, BossRobotAttackBeamState.cs, BossRobotAttackCannonState.cs, BossRobotAttackStompState.cs
+- 플레이어를 공격하는 상태 클래스입니다.
+
+### 📃BossRobotDestroyedLeftArmState.cs, BossRobotDestroyedRightArmState.cs, BossRobotRepairState.cs
+- 보스 로봇의 파괴 및 수리 상태 클래스입니다.
+
