@@ -67,3 +67,19 @@
 
 - **``GetActivePopupCount()``**
   - 현재 화면에 표시 중인 팝업의 개수를 반환하는 메서드.
+
+## 📗SoundManager.cs
+- 게임 내에서 사운드를 효과적으로 관리하고, BGM과 Effect 간에 별도의 AudioSource를 사용하여 세밀한 제어가 가능하도록 하는 클래스.
+
+- **``GetAudioSource(Sound soundType)``**
+  - 지정된 사운드 유형에 대한 AudioSource를 반환합니다.
+
+- **``SetSoundData()``**
+  - PlayerPrefs를 사용하여 BGM과 Effect의 볼륨 설정을 초기화하거나 불러오는 메서드.
+
+- **``Play(AudioClip audioClip, Sound type = Sound.Effect, float pitch = 1.0f)``**
+  - 지정된 오디오 클립을 재생하는 메서드로, BGM과 Effect를 나누어 처리합니다.
+
+- **``GetOrAddAudioClip(string path, Sound type = Sound.Effect)``**
+  - 경로를 통해 오디오 클립을 가져오거나 존재하지 않을 경우 새로 로드하여 반환하는 메서드.
+  - BGM은 중복 로드를 피하기 위해 Resources.Load를 사용하고, Effect는 중복된 로드를 방지하기 위해 _audioClips 딕셔너리를 사용.
