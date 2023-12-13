@@ -67,9 +67,3 @@
 
 - **``GetActivePopupCount()``**
   - 현재 화면에 표시 중인 팝업의 개수를 반환하는 메서드.
-
-## 📗UIManager.cs
-- UI 팝업의 생성, 표시, 닫기, 조회 등을 효과적으로 관리하기 위한 클래스.
-
-- **``ShowPopup(string popupname)``**
-  - 주어진 팝업 이름에 해당하는 프리팹을 로드하고 ShowPopupWithPrefab에 로드된 오브젝트를 넘겨주고 실행합니다.
