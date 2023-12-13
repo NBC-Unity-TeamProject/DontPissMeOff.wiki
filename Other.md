@@ -24,3 +24,7 @@
 
 - **``ReturnHitEffectToPool()``**
   - 히트 효과를 Object Pool에 반환하는 메서드.
+
+## 📗SlowMotion.cs
+- **``IEnumerator SlowMotionCoroutine()``**
+  - 셋팅된 _timer 동안 타임스케일을 slowFactor만큼 DOTween을 통해 전환시킵니다.
