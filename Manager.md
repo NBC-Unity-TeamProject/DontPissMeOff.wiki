@@ -43,9 +43,33 @@
 ## 📗UIManager.cs
 - UI 팝업의 생성, 표시, 닫기, 조회 등을 효과적으로 관리하기 위한 클래스.
 
-- **``SetGraphicsData()``**
-  - PlayerPrefs를 사용하여 그래픽 설정을 관리하며, 저장된 설정이 없을 경우 기본값으로 설정.
-  - 저장된 설정이 있으면 해당 설정으로 렌더링 파이프라인을 설정.
+- **``ShowPopup(string popupname)``**
+  - 주어진 팝업 이름에 해당하는 프리팹을 로드하고 ShowPopupWithPrefab에 로드된 오브젝트를 넘겨주고 실행합니다.
 
-- **``SetPipeline(int value)``**
-  - 그래픽 설정을 변경하고, 변경된 설정에 따라 품질 수준과 렌더링 파이프라인을 설정하는 메서드.
+- **``ShowPopupWithPrefab(GameObject prefab, string popupName)``**
+  - 주어진 프리팹을 사용하여 새로운 게임 오브젝트 팝업을 생성하고 ShowPopup 메서드를 호출합니다.
+
+- **``ShowPopup(GameObject obj, string popupname)``**
+  - 주어진 게임 오브젝트를 기반으로 팝업을 표시합니다.
+  - obj에서 UIPopup 컴포넌트를 가져오고, 가져온 UIPopup을 popups 리스트에 추가합니다.
+
+- **``CloseAllPopup()``**
+  - 모든 팝업을 닫고 삭제하는 메서드.
+
+- **``ClosePopup()``**
+  - 현재 화면에 표시 중인 가장 위에 있는 팝업을 닫고 삭제하는 메서드.
+
+- **``GetPopup()``**
+  - 현재 화면에 표시 중인 가장 위에 있는 팝업을 가져오는 메서드.
+
+- **``IsOpenedPopup(string popupname)``**
+  - 주어진 팝업 이름에 해당하는 팝업이 현재 열려있는지 여부를 반환하는 메서드.
+
+- **``GetActivePopupCount()``**
+  - 현재 화면에 표시 중인 팝업의 개수를 반환하는 메서드.
+
+## 📗UIManager.cs
+- UI 팝업의 생성, 표시, 닫기, 조회 등을 효과적으로 관리하기 위한 클래스.
+
+- **``ShowPopup(string popupname)``**
+  - 주어진 팝업 이름에 해당하는 프리팹을 로드하고 ShowPopupWithPrefab에 로드된 오브젝트를 넘겨주고 실행합니다.
