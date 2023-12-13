@@ -11,9 +11,6 @@
 - **``DisableCoroutine(float time)``**
   - time 이후 게임 오브젝트를 비활성화 하는 코루틴입니다.
 
-## 📗EnemyAnimationData.cs
-- 적 캐릭터(Enemy)의 애니메이션 관련 데이터를 정의하고 초기화하는 클래스
-
 ## 📗EnemyStateMachine.cs
 - 적 캐릭터(Enemy)의 여러 상태와 그에 필요한 속성들을 정의하고 초기화하는 역할을 수행합니다.
 
