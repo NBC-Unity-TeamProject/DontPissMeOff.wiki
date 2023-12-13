@@ -28,3 +28,11 @@
 ## 📗SlowMotion.cs
 - **``IEnumerator SlowMotionCoroutine()``**
   - 셋팅된 _timer 동안 타임스케일을 slowFactor만큼 DOTween을 통해 전환시킵니다.
+
+## 📗ObjectPool.cs
+- **``GameObject SpawnFromPool(string tag, Vector3 position, Quaternion rotation)``**
+  - poolDictionary에 저장해둔 오브젝트 큐 에서 스폰하기위한 오브젝트를 하나 꺼내 반환을 합니다.
+
+- **``void ReturnToPool(string tag, GameObject obj)``**
+  - 사용이 끝난 오브젝트를 다시 poolDictionary에 저장해둔 오브젝트 큐로 돌려 보냅니다.
+
