@@ -83,3 +83,15 @@
 - **``GetOrAddAudioClip(string path, Sound type = Sound.Effect)``**
   - 경로를 통해 오디오 클립을 가져오거나 존재하지 않을 경우 새로 로드하여 반환하는 메서드.
   - BGM은 중복 로드를 피하기 위해 Resources.Load를 사용하고, Effect는 중복된 로드를 방지하기 위해 _audioClips 딕셔너리를 사용.
+
+## 📗TimelineManager.cs
+- 타임라인 기능을 관리하는 클래스.
+
+- **``Start()``**
+  - 타임라인을 설정한 시간으로 스킵하는 버튼을 표시하는 SkipTimelineUI 프리팹을 생성합니다.
+
+- **``Update()``**
+  - Q 키를 누르고 있다면 게이지를 채우는 ChangeFillAmount 메서드를 호출합니다.
+
+- **``OnSkipTime()`` ``OffSkipTime()``**
+  - 스킵기능을 On, Off 하는 기능입니다.
